@@ -32,7 +32,12 @@ val appVersionCode: Int = run {
 
 android {
     namespace = "xyz.photocleaner"
-    compileSdk = 37
+    // 37.1: Compose 1.13 (animation, foundation-layout) refuses to build against 37.0 (checkAarMetadata).
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "xyz.photocleaner"
