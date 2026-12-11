@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo Cleaner: go through your Google Photos one at a time</title>
+<meta name="description" content="Photo Cleaner is an open-source Android app for going through your Google Photos library month by month, keeping or deleting one photo at a time. No backend, no account, no analytics.">
+<meta property="og:title" content="Photo Cleaner">
+<meta property="og:description" content="Go through your Google Photos library one photo at a time, month by month, keeping or deleting each one.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://photocleaner.mgopee.me/">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://photocleaner.mgopee.me/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/icon.svg" alt="" width="32" height="32">Photo Cleaner</a>
+    <nav>
+      <a href="#risks">Read this first</a>
+      <a href="#how">How it works</a>
+      <a href="#get">Get it</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/Nissaar/google-photos-cleaner">Source</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="pill">Open source · MIT</span>
+      <h1>Sort your Google Photos, one photo at a time.</h1>
+      <p class="lead">An Android app for going through your library month by month and keeping or deleting each photo with a swipe. Deletions are real: they go to the Google Photos trash. There is no backend, no account and no analytics.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://github.com/Nissaar/google-photos-cleaner/releases/latest">Download the APK</a>
+        <a class="btn" href="#risks">Read this first</a>
+      </div>
+    </div>
+    <img class="shot" src="img/ui-swipe.svg" width="360" height="660" alt="Illustration of the swipe screen with a card being dragged to delete">
+  </div>
+
+  <section id="risks">
+    <h2>Read this first</h2>
+    <div class="grid two">
+      <div class="card warn"><h3>It is not an official Google app</h3><p>It is an independent project and is not affiliated with or endorsed by Google. Google Photos is a trademark of Google LLC.</p></div>
+      <div class="card warn"><h3>It uses undocumented endpoints</h3><p>Google's official Photos API cannot list a library or delete anything, so the app uses the same internal calls the Google Photos website makes. That is against the Google Photos terms of service. It runs on your own account and your own photos, but account action is always at Google's discretion, and Google can break the app at any time.</p></div>
+      <div class="card warn"><h3>Back up before a bulk delete</h3><p>Trashed photos stay recoverable for 60 days, but a real backup is the safety net. Run a <a href="https://takeout.google.com">Google Takeout</a> export first.</p></div>
+      <div class="card warn"><h3>Not on Google Play</h3><p>Because of the above, it is distributed as a signed APK from GitHub, and you can build it from source yourself.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Sign in on Google's own page</h3><p>The app has no login form. It opens the real photos.google.com in a built-in browser, and you sign in there.</p></div>
+      <div class="card"><h3>2. Pick a month and swipe</h3><p>Right keeps, left deletes. Videos play in place and undo steps back. Verdicts stay on your phone and nothing is sent to Google yet.</p></div>
+      <div class="card"><h3>3. Review, then confirm</h3><p>One screen lists everything marked for deletion. Pull any photo back out, then confirm. It is the only screen that changes your account.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The screens</h2>
+    <p class="note">These are illustrations of the layout, not screenshots. The app blocks screenshots by default because the screen shows your photo library.</p>
+    <div class="phones three">
+      <figure><img class="shot" src="img/ui-months.svg" width="360" height="660" loading="lazy" alt="Month picker with To review, Done and All filters"><figcaption>Pick a month</figcaption></figure>
+      <figure><img class="shot" src="img/ui-swipe.svg" width="360" height="660" loading="lazy" alt="Swipe deck with a DELETE stamp on the card"><figcaption>Review one at a time</figcaption></figure>
+      <figure><img class="shot" src="img/ui-review.svg" width="360" height="660" loading="lazy" alt="Grid of photos marked for deletion above a confirm button"><figcaption>Confirm before anything happens</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Built to keep your account safe</h2>
+    <div class="grid two">
+      <div class="card"><h3>No Google credential is stored</h3><p>The session cookies stay in the built-in browser's own storage. They are never copied into app storage, the database or the logs.</p></div>
+      <div class="card"><h3>Two ways to delete</h3><p>Move to the trash, or collect the photos in a "To Be Deleted" album and delete them yourself in Google Photos.</p></div>
+      <div class="card"><h3>Encrypted and locked down</h3><p>Your verdicts are kept in an encrypted database with a key held in the Android Keystore. There is an optional biometric lock, no cloud backup, and the app blocks screenshots by default.</p></div>
+      <div class="card"><h3>Almost no permissions</h3><p>Internet access and optional biometric unlock. There is no storage, account or location access.</p></div>
+    </div>
+  </section>
+
+  <section id="get">
+    <h2>Get it</h2>
+    <div class="grid">
+      <div class="card"><h3>Android</h3><p>Android 8 or newer. Download the signed APK and checksums from the <a href="https://github.com/Nissaar/google-photos-cleaner/releases/latest">latest release</a>, then allow installs from your browser or file manager.</p></div>
+      <div class="card"><h3>Build it yourself</h3><p>Gradle and JDK 17. Instructions are in the <a href="https://github.com/Nissaar/google-photos-cleaner#building">README</a>.</p></div>
+      <div class="card"><h3>Source and issues</h3><p>MIT licensed on <a href="https://github.com/Nissaar/google-photos-cleaner">GitHub</a>. Bug reports are welcome there.</p></div>
+    </div>
+    <p class="note">Using a Nextcloud server instead? See <a href="https://photosweep.mgopee.me">Photo Sweep</a>, the same idea for your own library.</p>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    Photo Cleaner is made by <a href="https://www.mgopee.me">Nissaar Gopee</a> · <a href="privacy.html">Privacy</a> · Not affiliated with Google
+  </div>
+</footer>
+</body>
+</html>

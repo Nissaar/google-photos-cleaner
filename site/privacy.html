@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo Cleaner privacy policy</title>
+<meta name="description" content="What data the Photo Cleaner Android app and this website handle.">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://photocleaner.mgopee.me/privacy.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/icon.svg" alt="" width="32" height="32">Photo Cleaner</a>
+    <nav><a href="/">Home</a><a href="https://github.com/Nissaar/google-photos-cleaner">Source</a></nav>
+  </div>
+</header>
+<main>
+<div class="wrap prose">
+  <h1>Privacy policy</h1>
+  <p class="note">Last updated 11 December 2026.</p>
+
+  <p>The short version: Photo Cleaner does not collect your data. There is no developer-run server behind it, no account, no analytics, no advertising and no crash reporting. The app talks to Google and to nothing else.</p>
+
+  <h2>The Android app</h2>
+  <ul>
+    <li>You sign in on Google's own page inside the app's built-in browser. The app has no login form and never sees your password.</li>
+    <li>Google session cookies stay in the built-in browser's own cookie storage. The app does not copy them into its database, files or logs.</li>
+    <li>Calls to Google Photos are made from inside the Google Photos page itself, so the app receives parsed results and never handles a token.</li>
+    <li><b>One exception.</b> Your photo thumbnails are private to your account, so to display them the app's image loader reads the session cookie at request time and sends it straight to Google's own image hosts. It is sent to Google hosts only, and nothing is retained.</li>
+    <li>Your keep and delete decisions are stored on the phone in an encrypted database, with the key held in the Android Keystore. They are sent to Google only when you confirm on the review screen.</li>
+    <li>Cloud backup and device-to-device transfer of app data are turned off. The app blocks screenshots and the recent-apps thumbnail by default, and you can change that in Settings.</li>
+    <li>Declared permissions: internet, and biometric unlock if you turn it on. It does not request access to storage, accounts, contacts or location.</li>
+    <li>The app contains no analytics, advertising, tracking or crash-reporting code.</li>
+  </ul>
+
+  <h2>Google's role</h2>
+  <p>Your photos and your account stay with Google, and Google's own privacy policy applies to them. This app is independent and is not affiliated with or endorsed by Google. Deleted photos go to the Google Photos trash, where Google keeps them for 60 days.</p>
+
+  <h2>This website</h2>
+  <ul>
+    <li>It is a static site. It sets no cookies and loads no third-party scripts, fonts or trackers.</li>
+    <li>It is served by Cloudflare, which processes standard request data (such as IP address) to deliver pages and may keep short-lived, aggregated traffic statistics. The developer does not receive personal data from that.</li>
+  </ul>
+
+  <h2>Sharing and retention</h2>
+  <p>Because the developer receives no data, there is nothing to share, sell or retain. Data lives on your phone and in your Google account. You remove the local data by uninstalling the app.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the date above changes and earlier versions stay in the <a href="https://github.com/Nissaar/google-photos-cleaner">project's git history</a>. Questions can go to the <a href="https://github.com/Nissaar/google-photos-cleaner/issues">issue tracker</a>.</p>
+</div>
+</main>
+<footer><div class="wrap"><a href="/">Photo Cleaner</a> · made by <a href="https://www.mgopee.me">Nissaar Gopee</a> · Not affiliated with Google</div></footer>
+</body>
+</html>
