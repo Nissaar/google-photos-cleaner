@@ -1,8 +1,11 @@
 /*
+  ! Access-Control-Allow-Origin
   Content-Security-Policy: default-src 'none'; script-src https://umami.nissaar.com; connect-src https://umami.nissaar.com; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
 /img/*
   Cache-Control: public, max-age=604800
